@@ -1,2 +1,10 @@
-# AboutMe
-boykisser
+# **"I'm still myself on drugs, right? Just a bit more fabulous."**
+Morrie / Rumi 
+
+He / Vamp / Loss
+
+The original morrie memento + Bloodykeys Creator
+
+Im well proud of my strawpage read it pls
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/a28f9cdd-f90f-46c2-810f-cf9c2d82ace4" />
