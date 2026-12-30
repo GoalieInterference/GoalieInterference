@@ -5,6 +5,8 @@ Morrie / Rumi
 
 He / Vamp / Loss
 
+bat bitch with bpd and audhd
+
 The original morrie memento + Bloodykeys enjoyer
 
 Im well proud of my strawpage read it pls
