@@ -1,6 +1,8 @@
 # **"I'm still myself on drugs, right? Just a bit more fabulous."**
 Morrie / Rumi 
 
+17 - 23/01
+
 He / Vamp / Loss
 
 The original morrie memento + Bloodykeys enjoyer
