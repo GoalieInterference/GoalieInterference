@@ -3,7 +3,7 @@ Morrie / Rumi
 
 He / Vamp / Loss
 
-The original morrie memento + Bloodykeys Creator
+The original morrie memento + Bloodykeys enjoyer
 
 Im well proud of my strawpage read it pls
 
