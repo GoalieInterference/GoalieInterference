@@ -11,7 +11,8 @@ The original morrie memento + Bloodykeys enjoyer
 
 Im well proud of my strawpage read it pls
 
-often chilling with my friends!! or with @legendaryDu0
+often chilling with [Damon!!](https://github.com/legendaryDu0)
+
 <details>
 <summary>more info </summary>
 
