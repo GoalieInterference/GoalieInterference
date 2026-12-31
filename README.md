@@ -13,6 +13,6 @@ Im well proud of my strawpage read it pls
 
 Morrie Memento Fictkin - iwc doubles - nick x jack Shippers iwec i dont like u guys.
 
-often chilling with my friends!! or with damon 
+often chilling with my friends!! or with @legendaryDu0 
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/a28f9cdd-f90f-46c2-810f-cf9c2d82ace4" />
