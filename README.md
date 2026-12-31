@@ -1,11 +1,16 @@
 # **"I'm still myself on drugs, right? Just a bit more fabulous."**
 Morrie / Rumi 
 
-17 - 23/01
+adult - 23/01
 
 He / Vamp / Loss
 
-bat bitch with bpd and audhd
+<summary> info about me </summary>
+Vampire boy with BPD + AUDHD
+i often cant tell tone and am quite slow at processing words sometimes
+We happy few has been my special interest for 5 years! i love it dearly and will often fight users about it if they piss me off
+my timezone is aest, and im often on in the day!
+any genuine attempts of flirtation will be shot down. i'm not putting myself in a cycle where i know i'll have more bpd episodes.
 
 The original morrie memento + Bloodykeys enjoyer
 
