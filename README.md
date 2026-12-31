@@ -6,6 +6,12 @@ adult - 23/01
 He / Vamp / Loss
 
 Ydris Yume
+
+The original morrie memento + Bloodykeys enjoyer
+
+Im well proud of my strawpage read it pls
+
+often chilling with my friends!! or with @legendaryDu0 
 <details>
 <summary>more info </summary>
 
@@ -23,12 +29,6 @@ any genuine attempts of flirtation will be shot down. i'm not putting myself in 
 
 
 </details>
-
-The original morrie memento + Bloodykeys enjoyer
-
-Im well proud of my strawpage read it pls
-
-often chilling with my friends!! or with @legendaryDu0 
 <details>
 <summary>interact with caution </summary>
 
