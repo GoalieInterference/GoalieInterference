@@ -13,6 +13,7 @@ Im well proud of my strawpage read it pls
 
 often chilling with [Damon!!](https://github.com/legendaryDu0)
 
+The Foggy Jack of [PT Fandoms!!](https://github.com/pt-fandom)
 <details>
 <summary>more info </summary>
 
